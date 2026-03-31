@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body.bg-image {
+  background:
+    linear-gradient(rgba(8, 15, 35, 0.78), rgba(8, 15, 35, 0.78)),
+    url("https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1600");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  padding: 36px 30px;
+  border-radius: 22px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.comment-card {
+  max-width: 560px;
+}
+
+.card h2 {
+  color: #111827;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.card h3 {
+  color: #4b5563;
+  margin-bottom: 22px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background: #f9fafb;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  background: white;
+}
+
+textarea {
+  resize: none;
+  min-height: 130px;
+}
+
+button {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.logout-btn {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.small-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.small-text a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.small-text a:hover {
+  text-decoration: underline;
+}
+
+.forgot-link {
+  text-align: right;
+  margin-top: -4px;
+  margin-bottom: 4px;
+}
+
+.status-box {
+  background: linear-gradient(135deg, #eff6ff, #f8fafc);
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.status-box p {
+  margin: 7px 0;
+  font-size: 15px;
+  color: #1f2937;
+}
+
+.result-box {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  border: 1px solid #e0e7ff;
+  padding: 16px;
+  border-radius: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-popup {
+  position: fixed;
+  top: 28px;
+  right: 28px;
+  min-width: 290px;
+  max-width: 360px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  z-index: 9999;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+  display: none;
+}
+
+.custom-popup.success {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.custom-popup.error {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.custom-popup.warning {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.custom-popup.info {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.block-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(rgba(15, 0, 0, 0.92), rgba(15, 0, 0, 0.95)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  flex-direction: column;
+  text-align: center;
+  padding: 24px;
+}
+
+.block-overlay h1 {
+  font-size: 54px;
+  color: #ff4d4d;
+  margin-bottom: 20px;
+}
+
+.block-overlay p {
+  font-size: 21px;
+  color: #ffffff;
+  max-width: 760px;
+  line-height: 1.7;
+}
+
+.block-overlay button {
+  margin-top: 30px;
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 28px 20px;
+  }
+
+  .card h2 {
+    font-size: 24px;
+  }
+
+  .block-overlay h1 {
+    font-size: 36px;
+  }
+
+  .block-overlay p {
+    font-size: 17px;
+  }
+
+  .custom-popup {
+    right: 14px;
+    left: 14px;
+    top: 16px;
+    min-width: auto;
+    max-width: none;
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-image">
+
+  <div class="container">
+    <div class="card">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <input type="text" id="loginName" placeholder="Enter Name" required />
+        <input type="email" id="loginEmail" placeholder="Enter Email" required />
+        <input type="password" id="loginPassword" placeholder="Enter Password" required />
+
+        <p class="small-text forgot-link">
+          <a href="forgot-password.html">Forgot Password?</a>
+        </p>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="small-text">
+        Not registered yet?
+        <a href="signup.html">Signup</a>
+      </p>
+    </div>
+  </div>
+
+  <div id="popup" class="custom-popup"></div>
+
+  <div id="blockOverlay" class="block-overlay">
+    <h1>USER IS BLOCKED</h1>
+    <p>This account has been blocked due to repeated bullying activity.</p>
+    <button onclick="window.location.href='signup.html'">Go to Sign Up</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

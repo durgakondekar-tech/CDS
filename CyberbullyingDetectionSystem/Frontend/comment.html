@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comment Check</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-image">
+
+  <div class="container">
+    <div class="card comment-card">
+      <h2>Cyberbullying Comment Checker</h2>
+      <h3 id="welcomeUser">Welcome</h3>
+
+      <div class="status-box">
+        <p><strong>Bullying Count:</strong> <span id="commentCount">0/5</span></p>
+        <p><strong>Status:</strong> <span id="blockStatus">User is active.</span></p>
+      </div>
+
+      <form id="commentForm">
+        <textarea id="commentText" placeholder="Enter your comment here..." required></textarea>
+        <button type="submit">Check Comment</button>
+      </form>
+
+      <div class="result-box">
+        <p id="resultMessage">Comment result will appear here...</p>
+      </div>
+
+      <button class="logout-btn" onclick="logoutUser()">Logout</button>
+    </div>
+  </div>
+
+  <div id="popup" class="custom-popup"></div>
+
+  <div id="blockOverlay" class="block-overlay">
+    <h1>USER IS BLOCKED</h1>
+    <p>
+      You have crossed the bullying limit of 5 detected bullying comments.
+      Your account has been blocked for violating cyber safety rules.
+    </p>
+    <button onclick="logoutUser()">Go to Sign Up</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
